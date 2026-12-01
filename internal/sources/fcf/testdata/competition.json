@@ -1,0 +1,24 @@
+[
+    {
+        "id": 422,
+        "championship": "Cearense Superbet",
+        "regulation": "",
+        "category": {
+            "id": 1,
+            "category": "S\u00e9rie A",
+            "professional": "1",
+            "order": 2
+        },
+        "year": {
+            "id": 128,
+            "year": null
+        },
+        "start": "2026-01-06",
+        "maxSubstitutions": 3,
+        "totalRelated": 18,
+        "abbreviation": null,
+        "gamesResults": 0,
+        "photo": "adm\/campeonatos\/escudos\/logo_422.png",
+        "parentChampionship": null
+    }
+]
