@@ -5,10 +5,13 @@ import (
 	"strings"
 
 	canonical "github.com/sofi-io/sofi-dashboard/internal/competition"
+
+	"github.com/sofi-io/sofi-dashboard/internal/sources/httpclient"
+
 	"github.com/sofi-io/sofi-dashboard/internal/sources/cbf"
 	"github.com/sofi-io/sofi-dashboard/internal/sources/fbf"
+	"github.com/sofi-io/sofi-dashboard/internal/sources/fcf"
 	"github.com/sofi-io/sofi-dashboard/internal/sources/fpf"
-	"github.com/sofi-io/sofi-dashboard/internal/sources/httpclient"
 )
 
 func NewDiscoverer(source string) (canonical.Discoverer, error) {
@@ -36,6 +39,14 @@ func NewDiscoverer(source string) (canonical.Discoverer, error) {
 		}
 
 		return fbf.NewAdapter(client), nil
+
+	case "fcf":
+		client, err := httpclient.NewClient(httpclient.ClientConfig{})
+		if err != nil {
+			return nil, fmt.Errorf("initialize FCF client: %w", err)
+		}
+
+		return fcf.NewAdapter(client), nil
 
 	default:
 		return nil, fmt.Errorf(
