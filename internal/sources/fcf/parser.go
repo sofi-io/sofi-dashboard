@@ -56,7 +56,7 @@ func ParseCompetition(competitionURL string, rawJSON string) (canonical.Competit
 	if strings.HasPrefix(strings.ToLower(name), "cearense") {
 		switch category {
 		case "Série A", "Série B", "Série C":
-			name = "Campeonato Cearense " + category
+			name = "Cearense " + category
 		}
 	}
 
