@@ -465,7 +465,7 @@ export function HomePage() {
   const [stats, setStats] = useState<GeneralStats | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
-  const [selectedSeason, setSelectedSeason] = useState<string>('2026')
+  const [selectedSeason, setSelectedSeason] = useState<string>('Consolidado')
 
   useEffect(() => {
       fetchGeneralStats(selectedSeason)
