@@ -1,0 +1,135 @@
+[
+    {
+        "id": 730,
+        "phase": "Primeira fase",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    },
+    {
+        "id": 731,
+        "phase": "Quadrangular da perman\u00eancia",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    },
+    {
+        "id": 732,
+        "phase": "Segunda fase",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    },
+    {
+        "id": 733,
+        "phase": "Disputa do 5\u00ba Lugar",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    },
+    {
+        "id": 734,
+        "phase": "Semifinal",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    },
+    {
+        "id": 735,
+        "phase": "Disputa do 3\u00ba Lugar",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    },
+    {
+        "id": 736,
+        "phase": "Final",
+        "ponto_penalti": false,
+        "championship": {
+            "id": 422,
+            "championship": null,
+            "regulation": null,
+            "category": null,
+            "year": null,
+            "start": null,
+            "maxSubstitutions": null,
+            "totalRelated": null,
+            "abbreviation": null,
+            "gamesResults": null,
+            "photo": null,
+            "parentChampionship": null
+        }
+    }
+]
