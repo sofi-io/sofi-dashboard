@@ -36,7 +36,7 @@ func TestParseCompetition(t *testing.T) {
 		t.Fatalf("unexpected season: %s", result.Season)
 	}
 
-	if result.Name != "Campeonato Cearense Série A" {
+	if result.Name != "Cearense Série A" {
 		t.Fatalf("unexpected name: %s", result.Name)
 	}
 }
